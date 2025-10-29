@@ -1,0 +1,6 @@
+{
+  "name": "HOH inventory system",
+  "description": "An application to store and track the inventory of sneakers, streetwear, and collectibles, with AI-powered market data analysis.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}

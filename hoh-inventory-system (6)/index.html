@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOH inventory system</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --color-base: 15 23 42;
+        --color-surface: 30 41 59;
+        --color-primary: 34 197 94;
+        --color-primary-hover: 74 222 128;
+        --color-secondary: 51 65 85;
+        --color-subtle: 100 116 139;
+        --color-text-main: 226 232 240;
+        --color-text-secondary: 148 163 184;
+        --color-accent: 59 130 246;
+        --color-success: 16 185 129;
+        --color-warning: 245 158 11;
+        --color-error: 239 68 68;
+        --color-text-on-primary: 255 255 255;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'base': 'rgb(var(--color-base) / <alpha-value>)',
+              'surface': 'rgb(var(--color-surface) / <alpha-value>)',
+              'primary': 'rgb(var(--color-primary) / <alpha-value>)',
+              'primary-hover': 'rgb(var(--color-primary-hover) / <alpha-value>)',
+              'secondary': 'rgb(var(--color-secondary) / <alpha-value>)',
+              'subtle': 'rgb(var(--color-subtle) / <alpha-value>)',
+              'text-main': 'rgb(var(--color-text-main) / <alpha-value>)',
+              'text-secondary': 'rgb(var(--color-text-secondary) / <alpha-value>)',
+              'accent': 'rgb(var(--color-accent) / <alpha-value>)',
+              'success': 'rgb(var(--color-success) / <alpha-value>)',
+              'warning': 'rgb(var(--color-warning) / <alpha-value>)',
+              'error': 'rgb(var(--color-error) / <alpha-value>)',
+              'text-on-primary': 'rgb(var(--color-text-on-primary) / <alpha-value>)',
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.4.0/",
+    "vite": "https://aistudiocdn.com/vite@^7.1.12",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-base text-text-main">
+    <div id="root"></div>
+    <script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+    <script src="https://unpkg.com/jspdf-autotable@latest/dist/jspdf.plugin.autotable.js"></script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
